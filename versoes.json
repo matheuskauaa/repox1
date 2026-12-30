@@ -1,1 +1,56 @@
-
+{
+  "updatedAtMs": 1798653128223,
+  "versions": [],
+  "objections": [
+    {
+      "id": "obj_my9j5lsk_aguqpls7",
+      "ownerId": "local",
+      "title": "Estou sem tempo agora",
+      "category": "tempo",
+      "phaseHint": 1,
+      "rebuttal": "Super entendo, sei que a correria aí é grande. Eu te ligo exatamente para não tomar tempo: prefere que eu te mande um áudio de 30 segundos no WhatsApp ou te retorne amanhã às 10h?",
+      "followUpQuestion": "Qual número é melhor para o WhatsApp?",
+      "active": true
+    },
+    {
+      "id": "obj_my9j5lsk_j6ktcl51",
+      "ownerId": "local",
+      "title": "Já tenho quem faça isso",
+      "category": "ja_tenho",
+      "phaseHint": 2,
+      "rebuttal": "Excelente, sinal que você já leva isso a sério. Eu não quero que você troque nada agora — só te mostrar um ponto que vi de fora e que você pode até passar para quem te atende hoje.",
+      "followUpQuestion": "Você está satisfeito com o volume de clientes novos vindo de lá?",
+      "active": true
+    },
+    {
+      "id": "obj_my9j5lsk_z5kch6jh",
+      "ownerId": "local",
+      "title": "Me manda por WhatsApp",
+      "category": "desconfianca",
+      "phaseHint": 2,
+      "rebuttal": "Claro, mando sim! Só para eu não te mandar material genérico e te fazer perder tempo: hoje o seu maior foco é trazer mais gente nova ou aumentar o valor médio de quem já compra?",
+      "followUpQuestion": "Esse mesmo número tem WhatsApp?",
+      "active": true
+    },
+    {
+      "id": "obj_my9j5lsk_xirxxc5p",
+      "ownerId": "local",
+      "title": "Quanto custa?",
+      "category": "preco",
+      "phaseHint": 4,
+      "rebuttal": "Boa pergunta. Depende do tamanho da estrutura que faz sentido para a {empresa} — por isso antes de falar número, eu te mostro em 10 minutos o plano real e o retorno esperado. Se não fizer sentido, a gente para ali mesmo.",
+      "followUpQuestion": "Amanhã às 10h fica tranquilo para você ver?",
+      "active": true
+    },
+    {
+      "id": "obj_my9j5lsk_9grlf0ut",
+      "ownerId": "local",
+      "title": "Não tenho interesse",
+      "category": "outro",
+      "phaseHint": 0,
+      "rebuttal": "Justíssimo, obrigado pela sinceridade. Só por curiosidade rápida para eu melhorar meu contato: hoje a agenda de vocês já está cheia ou já testaram algo parecido e não gostaram?",
+      "followUpQuestion": "",
+      "active": true
+    }
+  ]
+}
