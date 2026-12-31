@@ -1,5 +1,5 @@
 {
-  "updatedAtMs": 1798686928473,
+  "updatedAtMs": 1798687013405,
   "versions": [
     {
       "id": "v_f1_myatvy5h_3de24mku",
@@ -25,7 +25,7 @@
         },
         {
           "id": "peca_myatx9p9_aig0y913",
-          "text": "Falo com o [nome do dono]?",
+          "text": "Falo com o {nome do dono}?",
           "note": "",
           "requiresResponse": true,
           "expectedResponses": [
@@ -67,7 +67,7 @@
             "type": "peca",
             "x": 451,
             "y": 156,
-            "text": "Falo com o [nome do dono]?",
+            "text": "Falo com o {nome do dono}?",
             "note": ""
           },
           {
