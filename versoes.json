@@ -1,6 +1,110 @@
 {
-  "updatedAtMs": 1798653128223,
-  "versions": [],
+  "updatedAtMs": 1798677338919,
+  "versions": [
+    {
+      "id": "v_f1_myatvy5h_3de24mku",
+      "ownerId": "local",
+      "phase": 1,
+      "name": "Confirmando dono e empresa",
+      "description": "",
+      "status": "active",
+      "elements": [
+        {
+          "id": "peca_myatvy5g_wm2cru5a",
+          "text": "Olá, boa tarde, é da {empresa}?",
+          "note": "",
+          "requiresResponse": true,
+          "expectedResponses": [
+            "Sim",
+            "Não"
+          ],
+          "responseMoods": {
+            "Sim": "positiva",
+            "Não": "positiva"
+          }
+        },
+        {
+          "id": "peca_myatx9p9_aig0y913",
+          "text": "Falo com o [nome do dono]?",
+          "note": "",
+          "requiresResponse": true,
+          "expectedResponses": [
+            "Sim, sou eu",
+            "Não é o dono"
+          ],
+          "responseMoods": {
+            "Sim, sou eu": "positiva",
+            "Não é o dono": "negativa"
+          }
+        }
+      ],
+      "boardGraph": {
+        "nodes": [
+          {
+            "id": "peca_myatvy5g_wm2cru5a",
+            "type": "peca",
+            "x": 120,
+            "y": 159,
+            "text": "Olá, boa tarde, é da {empresa}?",
+            "note": ""
+          },
+          {
+            "id": "dono_myatwnf5_byullnx5",
+            "type": "dono",
+            "x": 332,
+            "y": 193,
+            "expectedResponses": [
+              "Sim",
+              "Não"
+            ],
+            "responseMoods": {
+              "Sim": "positiva",
+              "Não": "positiva"
+            }
+          },
+          {
+            "id": "peca_myatx9p9_aig0y913",
+            "type": "peca",
+            "x": 451,
+            "y": 156,
+            "text": "Falo com o [nome do dono]?",
+            "note": ""
+          },
+          {
+            "id": "dono_myatxj29_jje7bxfb",
+            "type": "dono",
+            "x": 663,
+            "y": 190,
+            "expectedResponses": [
+              "Sim, sou eu",
+              "Não é o dono"
+            ],
+            "responseMoods": {
+              "Sim, sou eu": "positiva",
+              "Não é o dono": "negativa"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "edge_myatx7eq_tqmrd2qz",
+            "from": "peca_myatvy5g_wm2cru5a",
+            "to": "dono_myatwnf5_byullnx5"
+          },
+          {
+            "id": "edge_myatxt7l_hqhms28f",
+            "from": "dono_myatwnf5_byullnx5",
+            "to": "peca_myatx9p9_aig0y913"
+          },
+          {
+            "id": "edge_myatxv6a_qrzxk69j",
+            "from": "peca_myatx9p9_aig0y913",
+            "to": "dono_myatxj29_jje7bxfb"
+          }
+        ]
+      }
+    }
+  ],
   "objections": [
     {
       "id": "obj_my9j5lsk_aguqpls7",
