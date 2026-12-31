@@ -1,5 +1,5 @@
 {
-  "updatedAtMs": 1798677338919,
+  "updatedAtMs": 1798686928473,
   "versions": [
     {
       "id": "v_f1_myatvy5h_3de24mku",
@@ -100,6 +100,170 @@
             "id": "edge_myatxv6a_qrzxk69j",
             "from": "peca_myatx9p9_aig0y913",
             "to": "dono_myatxj29_jje7bxfb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v_f2_myazfk93_2ypra7t6",
+      "ownerId": "local",
+      "phase": 2,
+      "name": "AUTORIDADE NO ASSUNTO",
+      "description": "",
+      "status": "active",
+      "elements": [
+        {
+          "id": "peca_myazfk93_uwpbtido",
+          "text": "Como eu já trabalhei em uma empresa de {segmento}, observei que a sua se destaca pela qualidade do serviço e {diferencial específico da empresa}, inclusive vocês postaram {post recente} no instagram, certo?",
+          "note": "",
+          "requiresResponse": true,
+          "expectedResponses": [
+            "Exatamente",
+            "Não"
+          ],
+          "responseMoods": {
+            "Exatamente": "positiva",
+            "Não": "negativa"
+          }
+        },
+        {
+          "id": "peca_myazjsm4_biqzb9co",
+          "text": "Perfeito, então.... eu tô ligando porque eu notei que vocês ainda não possuem um site e uma boa presença no Google que poderia gerar mais clientes pra você, existe um motivo específico para isso? Foi falta de tempo? Ou alguém pra fazer?",
+          "note": "",
+          "requiresResponse": true,
+          "expectedResponses": [
+            "Falta de tempo",
+            "Não sei fazer",
+            "Falta alguém"
+          ],
+          "responseMoods": {
+            "Falta de tempo": "positiva",
+            "Não sei fazer": "neutra",
+            "Falta alguém": "positiva"
+          }
+        }
+      ],
+      "boardGraph": {
+        "nodes": [
+          {
+            "id": "peca_myazfk93_uwpbtido",
+            "type": "peca",
+            "x": 88,
+            "y": 159,
+            "text": "Como eu já trabalhei em uma empresa de {segmento}, observei que a sua se destaca pela qualidade do serviço e {diferencial específico da empresa}, inclusive vocês postaram {post recente} no instagram, certo?",
+            "note": ""
+          },
+          {
+            "id": "dono_myazjai8_gwluyf3f",
+            "type": "dono",
+            "x": 306,
+            "y": 193,
+            "expectedResponses": [
+              "Exatamente",
+              "Não"
+            ],
+            "responseMoods": {
+              "Exatamente": "positiva",
+              "Não": "negativa"
+            }
+          },
+          {
+            "id": "peca_myazjsm4_biqzb9co",
+            "type": "peca",
+            "x": 434,
+            "y": 159,
+            "text": "Perfeito, então.... eu tô ligando porque eu notei que vocês ainda não possuem um site e uma boa presença no Google que poderia gerar mais clientes pra você, existe um motivo específico para isso? Foi falta de tempo? Ou alguém pra fazer?",
+            "note": ""
+          },
+          {
+            "id": "dono_myazkzsq_jxfywpcr",
+            "type": "dono",
+            "x": 652,
+            "y": 193,
+            "expectedResponses": [
+              "Falta de tempo",
+              "Não sei fazer",
+              "Falta alguém"
+            ],
+            "responseMoods": {
+              "Falta de tempo": "positiva",
+              "Não sei fazer": "neutra",
+              "Falta alguém": "positiva"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "edge_myazjrgs_ukt2dy4k",
+            "from": "peca_myazfk93_uwpbtido",
+            "to": "dono_myazjai8_gwluyf3f"
+          },
+          {
+            "id": "edge_myazkwoi_2cf3jy9z",
+            "from": "dono_myazjai8_gwluyf3f",
+            "to": "peca_myazjsm4_biqzb9co"
+          },
+          {
+            "id": "edge_myazmkqg_pffxdkd7",
+            "from": "peca_myazjsm4_biqzb9co",
+            "to": "dono_myazkzsq_jxfywpcr"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v_f2_myazn5dl_pgbimkda",
+      "ownerId": "local",
+      "phase": 2,
+      "name": "PERGUNTA DIRETA",
+      "description": "",
+      "status": "active",
+      "elements": [
+        {
+          "id": "peca_myazn5dl_5mzixqac",
+          "text": "Vai ser rápido, eu tô ligando porque tava olhando algumas empresas de {segmento} e notei que a sua se destaca pela [diferencial específico da empresa]... Mas eu vi que vocês ainda não tem um site profissional e uma página no google, que ajuda muito a atrair mais clientes interessados, existe um motivo pra isso? Faltou tempo? Não tem ninguém pra fazer?",
+          "note": "",
+          "requiresResponse": true,
+          "expectedResponses": [
+            "Falta de tempo",
+            "Não sei fazer"
+          ],
+          "responseMoods": {
+            "Falta de tempo": "positiva",
+            "Não sei fazer": "neutra"
+          }
+        }
+      ],
+      "boardGraph": {
+        "nodes": [
+          {
+            "id": "peca_myazn5dl_5mzixqac",
+            "type": "peca",
+            "x": 88,
+            "y": 159,
+            "text": "Vai ser rápido, eu tô ligando porque tava olhando algumas empresas de {segmento} e notei que a sua se destaca pela [diferencial específico da empresa]... Mas eu vi que vocês ainda não tem um site profissional e uma página no google, que ajuda muito a atrair mais clientes interessados, existe um motivo pra isso? Faltou tempo? Não tem ninguém pra fazer?",
+            "note": ""
+          },
+          {
+            "id": "dono_myazoiav_f975evyi",
+            "type": "dono",
+            "x": 306,
+            "y": 193,
+            "expectedResponses": [
+              "Falta de tempo",
+              "Não sei fazer"
+            ],
+            "responseMoods": {
+              "Falta de tempo": "positiva",
+              "Não sei fazer": "neutra"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "edge_myazp43v_o6yehrkb",
+            "from": "peca_myazn5dl_5mzixqac",
+            "to": "dono_myazoiav_f975evyi"
           }
         ]
       }
