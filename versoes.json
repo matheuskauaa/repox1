@@ -1,5 +1,5 @@
 {
-  "updatedAtMs": 1798687013405,
+  "updatedAtMs": 1798694769857,
   "versions": [
     {
       "id": "v_f1_myatvy5h_3de24mku",
@@ -100,6 +100,105 @@
             "id": "edge_myatxv6a_qrzxk69j",
             "from": "peca_myatx9p9_aig0y913",
             "to": "dono_myatxj29_jje7bxfb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v_f2_myb4b12v_gpnkm6ca",
+      "ownerId": "local",
+      "phase": 2,
+      "name": "APRESENTAÇÃO + PERMISSÃO",
+      "description": "",
+      "status": "active",
+      "elements": [
+        {
+          "id": "peca_myb4b12u_d254rt5k",
+          "text": "Me chamo {meu nome}, trabalho fortalecendo a presença digital de empresas, consigo falar contigo por 27 segundos? Notei um ponto de melhoria que pode aumentar suas vendas e sua autoridade no mercado",
+          "note": "",
+          "requiresResponse": true,
+          "expectedResponses": [
+            "Sim",
+            "Não"
+          ],
+          "responseMoods": {
+            "Sim": "positiva",
+            "Não": "negativa"
+          }
+        },
+        {
+          "id": "peca_myb4bbml_d42acdxl",
+          "text": "Perfeito, então {nome do dono}, tô ligando porque notei que você ainda não possui um site profissional e isso prejudica a presença da sua empresa no Google, o seu instagram é bem definido e bem feito, mas desde sempre o google é o maior canal de clientes interessados em todos os mercados. Por isso eu pergunto se na sua empresa existe um motivo específico para isso?",
+          "note": "",
+          "requiresResponse": true,
+          "expectedResponses": [
+            "Sem tempo"
+          ],
+          "responseMoods": {
+            "Sem tempo": "positiva"
+          }
+        }
+      ],
+      "boardGraph": {
+        "nodes": [
+          {
+            "id": "peca_myb4b12u_d254rt5k",
+            "type": "peca",
+            "x": 88,
+            "y": 159,
+            "text": "Me chamo {meu nome}, trabalho fortalecendo a presença digital de empresas, consigo falar contigo por 27 segundos? Notei um ponto de melhoria que pode aumentar suas vendas e sua autoridade no mercado",
+            "note": ""
+          },
+          {
+            "id": "dono_myb4bxhg_97wfmily",
+            "type": "dono",
+            "x": 306,
+            "y": 193,
+            "expectedResponses": [
+              "Sim",
+              "Não"
+            ],
+            "responseMoods": {
+              "Sim": "positiva",
+              "Não": "negativa"
+            }
+          },
+          {
+            "id": "peca_myb4bbml_d42acdxl",
+            "type": "peca",
+            "x": 434,
+            "y": 159,
+            "text": "Perfeito, então {nome do dono}, tô ligando porque notei que você ainda não possui um site profissional e isso prejudica a presença da sua empresa no Google, o seu instagram é bem definido e bem feito, mas desde sempre o google é o maior canal de clientes interessados em todos os mercados. Por isso eu pergunto se na sua empresa existe um motivo específico para isso?",
+            "note": ""
+          },
+          {
+            "id": "dono_myb4cdc6_0g924piw",
+            "type": "dono",
+            "x": 652,
+            "y": 193,
+            "expectedResponses": [
+              "Sem tempo"
+            ],
+            "responseMoods": {
+              "Sem tempo": "positiva"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "edge_myb4c7x2_9cnqqfb0",
+            "from": "peca_myb4b12u_d254rt5k",
+            "to": "dono_myb4bxhg_97wfmily"
+          },
+          {
+            "id": "edge_myb4cbwd_mxptmuih",
+            "from": "dono_myb4bxhg_97wfmily",
+            "to": "peca_myb4bbml_d42acdxl"
+          },
+          {
+            "id": "edge_myb4cwit_3j63b88o",
+            "from": "peca_myb4bbml_d42acdxl",
+            "to": "dono_myb4cdc6_0g924piw"
           }
         ]
       }
@@ -264,6 +363,105 @@
             "id": "edge_myazp43v_o6yehrkb",
             "from": "peca_myazn5dl_5mzixqac",
             "to": "dono_myazoiav_f975evyi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v_f2_myb4dp85_qgrd7nut",
+      "ownerId": "local",
+      "phase": 2,
+      "name": "PROBLEMATIZANDO",
+      "description": "",
+      "status": "active",
+      "elements": [
+        {
+          "id": "peca_myb4dp85_yhl5ojku",
+          "text": "Perfeito então, como eu já trabalhei com isso, tava observando sua empresa na internet e eu notei que você tem uma forte presença no Instagram, inclusive até um post que saiu esses dias sobre {post recente}, não é isso? Esse é o instagram da sua empresa?",
+          "note": "",
+          "requiresResponse": true,
+          "expectedResponses": [
+            "Sim",
+            "Não"
+          ],
+          "responseMoods": {
+            "Sim": "positiva",
+            "Não": "negativa"
+          }
+        },
+        {
+          "id": "peca_myb4eg8t_mqypj94q",
+          "text": "Ótimo, o problema é que eu notei que vocês não possuem um site e a presença da sua empresa no google é bem menor, e é lá onde vem o maior número de clientes interessados, por mais que as pessoas passem mais tempo nas redes sociais, quando uma pessoa fura um pneu, por exemplo, ela vai atras de borracharia no google e não no instagram, entende? Por isso, a minha pergunta: existe um motivo específico pra isso?",
+          "note": "",
+          "requiresResponse": true,
+          "expectedResponses": [
+            "Sem tempo"
+          ],
+          "responseMoods": {
+            "Sem tempo": "positiva"
+          }
+        }
+      ],
+      "boardGraph": {
+        "nodes": [
+          {
+            "id": "peca_myb4dp85_yhl5ojku",
+            "type": "peca",
+            "x": 88,
+            "y": 159,
+            "text": "Perfeito então, como eu já trabalhei com isso, tava observando sua empresa na internet e eu notei que você tem uma forte presença no Instagram, inclusive até um post que saiu esses dias sobre {post recente}, não é isso? Esse é o instagram da sua empresa?",
+            "note": ""
+          },
+          {
+            "id": "dono_myb4e5t1_of4cxrc8",
+            "type": "dono",
+            "x": 306,
+            "y": 193,
+            "expectedResponses": [
+              "Sim",
+              "Não"
+            ],
+            "responseMoods": {
+              "Sim": "positiva",
+              "Não": "negativa"
+            }
+          },
+          {
+            "id": "peca_myb4eg8t_mqypj94q",
+            "type": "peca",
+            "x": 434,
+            "y": 159,
+            "text": "Ótimo, o problema é que eu notei que vocês não possuem um site e a presença da sua empresa no google é bem menor, e é lá onde vem o maior número de clientes interessados, por mais que as pessoas passem mais tempo nas redes sociais, quando uma pessoa fura um pneu, por exemplo, ela vai atras de borracharia no google e não no instagram, entende? Por isso, a minha pergunta: existe um motivo específico pra isso?",
+            "note": ""
+          },
+          {
+            "id": "dono_myb4eoh2_gmo4ffbg",
+            "type": "dono",
+            "x": 652,
+            "y": 193,
+            "expectedResponses": [
+              "Sem tempo"
+            ],
+            "responseMoods": {
+              "Sem tempo": "positiva"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "edge_myb4ew0l_o6wpisig",
+            "from": "peca_myb4dp85_yhl5ojku",
+            "to": "dono_myb4e5t1_of4cxrc8"
+          },
+          {
+            "id": "edge_myb4exhg_wodlk9pq",
+            "from": "dono_myb4e5t1_of4cxrc8",
+            "to": "peca_myb4eg8t_mqypj94q"
+          },
+          {
+            "id": "edge_myb4ez25_pufvp1ti",
+            "from": "peca_myb4eg8t_mqypj94q",
+            "to": "dono_myb4eoh2_gmo4ffbg"
           }
         ]
       }
